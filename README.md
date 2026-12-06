@@ -24,9 +24,8 @@
 </div>
 
 <p align="center">
-  <b>크리 (이종민 · Jongmin Lee)</b> — Myongji University<br/>
-  인공지능의 이론적 한계를 탐구하고, 로컬에서 빠르게 동작하는 시스템과 소프트웨어를 직접 구현합니다.<br/>
-  추천시스템 · 신경망 아키텍처 · 온디바이스 음성 · 게임 AI · 에이전트 도구에 집중하고 있습니다.
+  <b>크리 (이종민 · Jongmin Lee)</b> · Myongji University<br/>
+  추천시스템 · 신경망 아키텍처 · 온디바이스 음성 · 게임 AI · 로컬 도구
 </p>
 
 <br/>
