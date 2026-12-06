@@ -56,10 +56,10 @@
   <table width="100%">
     <tr>
       <td width="58%" align="center">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=CREE1116&show_icons=true&theme=transparent&hide_border=true&title_color=8C3B2B&icon_color=8C3B2B&text_color=737373" width="100%" alt="GitHub Stats" />
+        <img src="https://github-readme-stats-fast.vercel.app/api?username=CREE1116&show_icons=true&theme=transparent&hide_border=true&title_color=8C3B2B&icon_color=8C3B2B&text_color=737373" width="100%" alt="GitHub Stats" />
       </td>
       <td width="42%" align="center">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CREE1116&layout=compact&theme=transparent&hide_border=true&title_color=8C3B2B&text_color=737373&hide=html,css" width="100%" alt="Top Languages" />
+        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=CREE1116&layout=compact&theme=transparent&hide_border=true&title_color=8C3B2B&text_color=737373&hide=html,css" width="100%" alt="Top Languages" />
       </td>
     </tr>
   </table>
