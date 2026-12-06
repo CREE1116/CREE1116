@@ -22,6 +22,67 @@
 
 <br/>
 
+<h3>Featured Projects</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CREE1116/idiolect">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/idiolect" width="100%" alt="Idiolect" />
+      </a>
+      <br/>
+      <b><a href="https://github.com/CREE1116/idiolect">Idiolect</a></b> · <code>Swift 6</code> <code>Rust</code> <code>MLX</code><br/>
+      로컬 macOS Push-to-Talk 개인화 한국어 음성 입력기 · <a href="https://cree1116.github.io/idiolect/">Docs</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CREE1116/lancet">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/lancet" width="100%" alt="Lancet" />
+      </a>
+      <br/>
+      <b><a href="https://github.com/CREE1116/lancet">Lancet</a></b> · <code>Rust</code> <code>Tree-sitter</code> <code>CLI</code><br/>
+      멀티 에이전트용 고속 코드·AST·문서(PDF/HWP) 검색 및 트랜잭션 편집 CLI · <a href="https://cree1116.github.io/lancet/">Live Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CREE1116/weft">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/weft" width="100%" alt="Weft" />
+      </a>
+      <br/>
+      <b><a href="https://github.com/CREE1116/weft">Weft</a></b> · <code>Rust</code> <code>macOS</code> <code>Semantic Search</code><br/>
+      macOS·AI 에이전트용 로컬 시맨틱 파일 검색 앱
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CREE1116/oqboost-2.0">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/oqboost-2.0" width="100%" alt="OQBoost 2.0" />
+      </a>
+      <br/>
+      <b><a href="https://github.com/CREE1116/oqboost-2.0">OQBoost 2.0</a></b> · <code>Python</code> <code>C++</code> <code>GBDT</code><br/>
+      히스토그램 기반 2D-Oblique 그래디언트 부스팅 결정 트리 라이브러리
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CREE1116/myosu">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/myosu" width="100%" alt="Myosu" />
+      </a>
+      <br/>
+      <b><a href="https://github.com/CREE1116/myosu">묘수 (Myosu)</a></b> · <code>TypeScript</code> <code>AlphaZero</code> <code>MCTS</code><br/>
+      신경망과 브라우저 MCTS로 두는 렌주 오목 웹 앱 · <a href="https://myosu-mks.pages.dev">Play</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CREE1116/rustAutograd">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/rustAutograd" width="100%" alt="rustAutograd" />
+      </a>
+      <br/>
+      <b><a href="https://github.com/CREE1116/rustAutograd">rustAutograd</a></b> · <code>Rust</code> <code>Python</code> <code>Autograd</code><br/>
+      Python 수식 정의 → Rust 자동미분·컴파일·검증 엔진
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <h3>Research &amp; Open Models</h3>
 
 | Year | Venue / Release | Title | Link |
