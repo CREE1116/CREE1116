@@ -18,7 +18,6 @@
   <p>
     <a href="https://cree1116.github.io/"><img src="https://img.shields.io/badge/Portfolio-cree1116.github.io-8C3B2B?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
     <a href="https://huggingface.co/lCREEl"><img src="https://img.shields.io/badge/Hugging_Face-lCREEl-1F1B16?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
-    <a href="https://blog-cree1116.vercel.app"><img src="https://img.shields.io/badge/Blog-Vercel-2F2B26?style=flat-square&logo=vercel&logoColor=white" alt="Blog" /></a>
     <a href="https://hits.sh/github.com/CREE1116/"><img src="https://hits.sh/github.com/CREE1116.svg?view=today-total&style=flat-square&label=visitors&color=8C3B2B&labelColor=2F2B26" alt="Visitors" /></a>
   </p>
 
