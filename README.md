@@ -8,17 +8,34 @@
 
   <a href="https://cree1116.github.io/">
     <img
-      src="https://readme-typing-svg.herokuapp.com?font=IBM+Plex+Mono&weight=500&size=19&duration=3200&pause=1200&color=8C3B2B&center=true&vCenter=true&width=520&lines=Jongmin+Lee+%C2%B7+Myongji+University;Recommender+Systems+%C2%B7+Neural+Architectures"
+      src="https://readme-typing-svg.herokuapp.com?font=IBM+Plex+Mono&weight=500&size=19&duration=3200&pause=1200&color=8C3B2B&center=true&vCenter=true&width=560&lines=Jongmin+Lee+%C2%B7+Myongji+University;Tabular+ML+%C2%B7+GBDT+%C2%B7+Recommender+Systems;Writing+about+AI+for+beginners"
       alt="Typing Animation"
     />
   </a>
 
   <p>
     <a href="https://cree1116.github.io/"><img src="https://img.shields.io/badge/Portfolio-cree1116.github.io-8C3B2B?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://brunch.co.kr/@cree1116"><img src="https://img.shields.io/badge/Brunch-%40cree1116-1F1B16?style=flat-square&logoColor=white" alt="Brunch" /></a>
     <a href="https://huggingface.co/lCREEl"><img src="https://img.shields.io/badge/Hugging_Face-lCREEl-1F1B16?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
   </p>
 
 </div>
+
+<br/>
+
+명지대학교 컴퓨터공학과를 마치고 대학원 진학을 앞두고 있습니다.
+가장 좋아하는 분야는 **표(tabular) 데이터**입니다. 추천 시스템에서 시작해 GBDT, [OQBoost](https://github.com/CREE1116/oqboost-2.0)를 거쳐, 지금은 표를 이분그래프로 보고 셀 전체를 메모리에 올리지 않는 모델 **TinyTab**을 연구하고 있습니다.
+동시에 AI 개념을 처음 접하는 사람에게 닿는 글을 씁니다.
+
+> 추천 시스템 → GBDT → OQBoost → TinyTab. "표를 어떻게 자르고, 어떻게 읽을 것인가"를 계속 파고 있습니다.
+
+<br/>
+
+<h3>Now</h3>
+
+- **TinyTab** — 표를 이분그래프로 보는 선형 복잡도 모델 연구 중 (공개 저장소 준비 전)
+- **브런치북 연재** — [AI에게 일을 맡긴다는 것](https://brunch.co.kr/brunchbook/handoff2ai), 프롬프트의 시대에서 에이전트의 시대로
+- **대학원 진학 준비** — tabular ML 연구를 이어갈 예정입니다
 
 <br/>
 
@@ -27,6 +44,14 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/CREE1116/lancet">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/lancet" width="100%" alt="Lancet" />
+      </a>
+      <br/>
+      <b><a href="https://github.com/CREE1116/lancet">Lancet</a></b> · <code>Rust</code> <code>Tree-sitter</code> <code>CLI</code><br/>
+      멀티 에이전트용 고속 코드·AST·문서(PDF/HWP) 검색 및 트랜잭션 편집 CLI · <a href="https://cree1116.github.io/lancet/">Live Demo</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/CREE1116/idiolect">
         <img src="https://opengraph.githubassets.com/1/CREE1116/idiolect" width="100%" alt="Idiolect" />
       </a>
@@ -34,13 +59,23 @@
       <b><a href="https://github.com/CREE1116/idiolect">Idiolect</a></b> · <code>Swift 6</code> <code>Rust</code> <code>MLX</code><br/>
       로컬 macOS Push-to-Talk 개인화 한국어 음성 입력기 · <a href="https://cree1116.github.io/idiolect/">Docs</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/CREE1116/lancet">
-        <img src="https://opengraph.githubassets.com/1/CREE1116/lancet" width="100%" alt="Lancet" />
+      <a href="https://github.com/CREE1116/oqboost-2.0">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/oqboost-2.0" width="100%" alt="OQBoost 2.0" />
       </a>
       <br/>
-      <b><a href="https://github.com/CREE1116/lancet">Lancet</a></b> · <code>Rust</code> <code>Tree-sitter</code> <code>CLI</code><br/>
-      멀티 에이전트용 고속 코드·AST·문서(PDF/HWP) 검색 및 트랜잭션 편집 CLI · <a href="https://cree1116.github.io/lancet/">Live Demo</a>
+      <b><a href="https://github.com/CREE1116/oqboost-2.0">OQBoost 2.0</a></b> · <code>Python</code> <code>C++</code> <code>GBDT</code><br/>
+      사선트리의 표현력과 축분할의 속도를 함께 노린 GBDT. 변수를 2개로 제한해 방향 찾기의 닫힌 해를 유지합니다. 히스토그램 기반, C++ 백엔드.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CREE1116/rustAutograd">
+        <img src="https://opengraph.githubassets.com/1/CREE1116/rustAutograd" width="100%" alt="rustAutograd" />
+      </a>
+      <br/>
+      <b><a href="https://github.com/CREE1116/rustAutograd">rustAutograd (rg)</a></b> · <code>Rust</code> <code>Python</code> <code>Autograd</code><br/>
+      추상화를 지우고 수식 위주로. Python으로 수식을 정의하면 Rust에서 미분·컴파일·검증·실행합니다. 묘수도 이걸로 학습했습니다.
     </td>
   </tr>
   <tr>
@@ -53,16 +88,6 @@
       macOS·AI 에이전트용 로컬 시맨틱 파일 검색 앱
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/CREE1116/oqboost-2.0">
-        <img src="https://opengraph.githubassets.com/1/CREE1116/oqboost-2.0" width="100%" alt="OQBoost 2.0" />
-      </a>
-      <br/>
-      <b><a href="https://github.com/CREE1116/oqboost-2.0">OQBoost 2.0</a></b> · <code>Python</code> <code>C++</code> <code>GBDT</code><br/>
-      히스토그램 기반 2D-Oblique 그래디언트 부스팅 결정 트리 라이브러리
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/CREE1116/myosu">
         <img src="https://opengraph.githubassets.com/1/CREE1116/myosu" width="100%" alt="Myosu" />
       </a>
@@ -70,16 +95,20 @@
       <b><a href="https://github.com/CREE1116/myosu">묘수 (Myosu)</a></b> · <code>TypeScript</code> <code>AlphaZero</code> <code>MCTS</code><br/>
       신경망과 브라우저 MCTS로 두는 렌주 오목 웹 앱 · <a href="https://myosu-mks.pages.dev">Play</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/CREE1116/rustAutograd">
-        <img src="https://opengraph.githubassets.com/1/CREE1116/rustAutograd" width="100%" alt="rustAutograd" />
-      </a>
-      <br/>
-      <b><a href="https://github.com/CREE1116/rustAutograd">rustAutograd</a></b> · <code>Rust</code> <code>Python</code> <code>Autograd</code><br/>
-      Python 수식 정의 → Rust 자동미분·컴파일·검증 엔진
-    </td>
   </tr>
 </table>
+
+<br/>
+
+<h3>Writing</h3>
+
+AI를 처음 접하는 사람도 읽을 수 있게, 개념을 풀어 쓰는 글을 연재하고 있습니다.
+
+| | |
+| :--- | :--- |
+| 📚 **브런치북** | [**AI에게 일을 맡긴다는 것**](https://brunch.co.kr/brunchbook/handoff2ai) — 프롬프트의 시대에서 에이전트의 시대로. 연재 중 |
+| ✍️ **매거진** | [**AIRONY**](https://brunch.co.kr/magazine/airony) — AI 시대에 대해 생각하는 이슈들에 대한 의견 |
+| 📖 **전체 글** | [**브런치 @cree1116**](https://brunch.co.kr/@cree1116) — 알기쉬운 딥러닝 큐레이션을 지향합니다 |
 
 <br/>
 
